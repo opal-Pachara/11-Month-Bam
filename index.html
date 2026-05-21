@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 11 Months 💕</title>
+  <meta name="description" content="วันครบรอบ 11 เดือนของเรา" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- ============ SECTION 1: Welcome ============ -->
+  <section class="section section-welcome active" id="sectionWelcome">
+    <div class="card glass-card welcome-card">
+      <div class="emoji-bounce">🌷</div>
+      <h1 class="title-main">Happy 11 Months</h1>
+      <p class="subtitle">วันครบรอบ 11 เดือนของเรา 💕</p>
+      <div class="date-badge">
+        <span>📅 22 พฤษภาคม 2026</span>
+      </div>
+      <p class="welcome-text">เราผ่านมาด้วยกันได้ 11 เดือนแล้วนะ<br />เค้ามีอะไรอยากจะบอกจีราภางับ...</p>
+      <button class="btn btn-primary pulse-btn" id="btnStart">
+        <span>เปิดดูสิ่งที่เตรียมไว้ให้</span>
+        <span class="btn-icon">💝</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2: Message ============ -->
+  <section class="section section-message" id="sectionMessage">
+    <div class="card glass-card message-card">
+      <div class="emoji-bounce">💌</div>
+      <h2 class="section-title">มีอะไรอยากบอกจีราภา...</h2>
+      <div class="letter-box">
+        <p class="letter-text" id="letterText"></p>
+        <span class="cursor-blink" id="cursor">|</span>
+      </div>
+      <button class="btn btn-secondary" id="btnNext" style="display:none;">
+        <span>แต่ยังไม่หมดนะ...</span>
+        <span class="btn-icon">🎁</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3: Gift (Video) ============ -->
+  <section class="section section-gift" id="sectionGift">
+    <div class="card glass-card gift-card">
+      <div class="emoji-bounce">🎁</div>
+      <h2 class="section-title">มีของขวัญมาให้เธอ!</h2>
+      <p class="gift-subtitle">มีคนน่ารักอยากมาส่งดอกไม้ให้เธอ 🌸</p>
+      <div class="video-wrapper">
+        <video id="giftVideo" playsinline controls preload="metadata">
+          <source src="Golden.mp4" type="video/mp4" />
+          เบราว์เซอร์ไม่รองรับวิดีโอ
+        </video>
+      </div>
+      <button class="btn btn-primary" id="btnFinal">
+        <span>ดูข้อความสุดท้าย</span>
+        <span class="btn-icon">💗</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 4: Final ============ -->
+  <section class="section section-final" id="sectionFinal">
+    <div class="card glass-card final-card">
+      <div class="confetti-container" id="confetti"></div>
+      <div class="emoji-bounce big-emoji">🥰</div>
+      <h2 class="final-title">รักเธอนะ ❤️</h2>
+      <p class="final-text">
+        ขอบคุณที่อยู่กับเค้ามาตลอด 11 เดือนนะคะ<br />
+        แล้วเราจะมีวันครบรอบอีกเยอะเลยน้าา<br />
+        รักจีราภาที่สุดเลย 💕
+      </p>
+      <div class="month-counter">
+        <div class="counter-ring">
+          <span class="counter-number">11</span>
+          <span class="counter-label">เดือน</span>
+        </div>
+      </div>
+      <p class="final-footer">— จากพชร 🌷 —</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
